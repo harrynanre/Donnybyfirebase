@@ -1,0 +1,10 @@
+{
+  "/user/page": "app/user/page.js",
+  "/user/youtube/page": "app/user/youtube/page.js",
+  "/user/projects/page": "app/user/projects/page.js",
+  "/user/marketplace/page": "app/user/marketplace/page.js",
+  "/user/analytics/page": "app/user/analytics/page.js",
+  "/user/agents/page": "app/user/agents/page.js",
+  "/user/tasks/page": "app/user/tasks/page.js",
+  "/user/settings/page": "app/user/settings/page.js"
+}
